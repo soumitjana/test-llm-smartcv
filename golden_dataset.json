@@ -1,0 +1,448 @@
+{
+  "interview_templates": {
+    "technical_role": {
+      "role_title": "Software Engineer",
+      "description": "Technical assessment for software engineering positions",
+      "relevant_metrics": [
+        "technical_aptitude_score",
+        "critical_thinking_score", 
+        "problem_solving_score",
+        "communication_score",
+        "adaptability_score"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "question": "Explain the difference between SQL and NoSQL databases. When would you choose one over the other?",
+          "time_limit": 180,
+          "evaluation_criteria": {
+            "technical_aptitude_score": "Understanding of database concepts, architectural differences",
+            "critical_thinking_score": "Analysis of trade-offs and use cases",
+            "communication_score": "Clarity of explanation and use of appropriate terminology"
+          }
+        },
+        {
+          "id": 2,
+          "question": "Describe a challenging bug you encountered and how you debugged it. What tools or techniques did you use?",
+          "time_limit": 240,
+          "evaluation_criteria": {
+            "technical_aptitude_score": "Knowledge of debugging tools and methodologies",
+            "problem_solving_score": "Systematic approach to problem resolution",
+            "communication_score": "Structure and clarity of explanation"
+          }
+        },
+        {
+          "id": 3,
+          "question": "How would you optimize a slow-performing API endpoint that handles user authentication?",
+          "time_limit": 180,
+          "evaluation_criteria": {
+            "technical_aptitude_score": "Understanding of performance optimization techniques",
+            "critical_thinking_score": "Identification of potential bottlenecks and solutions",
+            "problem_solving_score": "Practical approach to performance improvement"
+          }
+        },
+        {
+          "id": 4,
+          "question": "Tell me about a time when you had to learn a new technology quickly for a project. How did you approach it?",
+          "time_limit": 180,
+          "evaluation_criteria": {
+            "adaptability_score": "Ability to learn and adapt to new technologies",
+            "problem_solving_score": "Strategic approach to learning",
+            "communication_score": "Clear articulation of learning process"
+          }
+        },
+        {
+          "id": 5,
+          "question": "Explain how you would design a system to handle 1 million concurrent users. What are the key considerations?",
+          "time_limit": 300,
+          "evaluation_criteria": {
+            "technical_aptitude_score": "System design knowledge and scalability concepts",
+            "critical_thinking_score": "Consideration of various technical challenges",
+            "problem_solving_score": "Comprehensive approach to complex system design"
+          }
+        }
+      ],
+      "scoring_rubric": {
+        "scale": "1-5",
+        "1": "Poor - Incorrect understanding, unclear communication",
+        "2": "Below Average - Basic understanding with significant gaps",
+        "3": "Average - Adequate understanding with minor issues",
+        "4": "Good - Strong understanding with clear explanation",
+        "5": "Excellent - Expert-level understanding with comprehensive explanation"
+      }
+    },
+    "operations_manager_role": {
+      "role_title": "Operations Manager",
+      "description": "Assessment for operations management positions",
+      "relevant_metrics": [
+        "time_management_score",
+        "customer_service_score",
+        "leadership_score",
+        "teamwork_score",
+        "communication_score"
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "question": "Describe how you would handle a situation where multiple urgent projects have competing deadlines. Walk me through your process.",
+          "time_limit": 180,
+          "evaluation_criteria": {
+            "time_management_score": "Ability to prioritize and manage competing demands",
+            "leadership_score": "Decision-making and delegation skills",
+            "communication_score": "Clear explanation of process and reasoning"
+          }
+        },
+        {
+          "id": 2,
+          "question": "Tell me about a time when you had to deal with an angry customer or stakeholder. How did you resolve the situation?",
+          "time_limit": 180,
+          "evaluation_criteria": {
+            "customer_service_score": "Understanding of customer service principles",
+            "communication_score": "Conflict resolution and interpersonal skills",
+            "leadership_score": "Ability to manage difficult situations"
+          }
+        },
+        {
+          "id": 3,
+          "question": "How would you motivate a team that's been working on a challenging project for several months and morale is low?",
+          "time_limit": 180,
+          "evaluation_criteria": {
+            "leadership_score": "Understanding of team motivation and management",
+            "teamwork_score": "Collaborative approach to team challenges",
+            "communication_score": "Ability to inspire and communicate vision"
+          }
+        },
+        {
+          "id": 4,
+          "question": "Describe your approach to coordinating a cross-functional project involving multiple departments with different priorities.",
+          "time_limit": 240,
+          "evaluation_criteria": {
+            "teamwork_score": "Collaboration across organizational boundaries",
+            "time_management_score": "Project coordination and planning skills",
+            "leadership_score": "Influence without direct authority"
+          }
+        },
+        {
+          "id": 5,
+          "question": "How do you ensure quality standards are maintained while also meeting tight operational deadlines?",
+          "time_limit": 180,
+          "evaluation_criteria": {
+            "time_management_score": "Balancing quality and efficiency",
+            "leadership_score": "Setting and maintaining standards",
+            "communication_score": "Explanation of quality management approach"
+          }
+        }
+      ],
+      "scoring_rubric": {
+        "scale": "1-5",
+        "1": "Poor - No relevant experience, unclear approach",
+        "2": "Below Average - Limited experience with basic understanding",
+        "3": "Average - Some experience with adequate approach",
+        "4": "Good - Strong experience with well-thought approach",
+        "5": "Excellent - Extensive experience with comprehensive, strategic approach"
+      }
+    }
+  },
+  "golden_dataset": [
+    {
+      "id": 1,
+      "role": "technical",
+      "question_id": 1,
+      "question": "Explain the difference between SQL and NoSQL databases. When would you choose one over the other?",
+      "candidate_answer": "SQL databases use structured tables with predefined schemas and ACID compliance, like MySQL and PostgreSQL. NoSQL databases like MongoDB and Cassandra offer flexible schemas and horizontal scalability. I'd choose SQL for applications requiring complex relationships and transactions, like financial systems. NoSQL is better for applications needing rapid scaling and flexible data models, like content management or real-time analytics.",
+      "quality_level": "excellent",
+      "human_verified_scores": {
+        "technical_aptitude_score": 5,
+        "critical_thinking_score": 5,
+        "communication_score": 5
+      },
+      "evaluator_notes": "Comprehensive understanding of both technologies with clear use case differentiation"
+    },
+    {
+      "id": 2,
+      "role": "technical", 
+      "question_id": 1,
+      "question": "Explain the difference between SQL and NoSQL databases. When would you choose one over the other?",
+      "candidate_answer": "SQL databases have tables and NoSQL doesn't. SQL is for structured data and NoSQL is for unstructured data. You use SQL when you need structure and NoSQL when you don't.",
+      "quality_level": "poor",
+      "human_verified_scores": {
+        "technical_aptitude_score": 2,
+        "critical_thinking_score": 2,
+        "communication_score": 2
+      },
+      "evaluator_notes": "Oversimplified explanation lacking technical depth and specific use cases"
+    },
+    {
+      "id": 3,
+      "role": "technical",
+      "question_id": 2,
+      "question": "Describe a challenging bug you encountered and how you debugged it. What tools or techniques did you use?",
+      "candidate_answer": "I encountered a memory leak in our Java application that was causing crashes in production. I used JProfiler to identify objects not being garbage collected, found it was due to event listeners not being properly removed. I implemented proper cleanup in finally blocks and added automated tests to prevent regression. The fix reduced memory usage by 40%.",
+      "quality_level": "excellent",
+      "human_verified_scores": {
+        "technical_aptitude_score": 5,
+        "problem_solving_score": 5,
+        "communication_score": 4
+      },
+      "evaluator_notes": "Systematic debugging approach with specific tools and measurable results"
+    },
+    {
+      "id": 4,
+      "role": "technical",
+      "question_id": 2,
+      "question": "Describe a challenging bug you encountered and how you debugged it. What tools or techniques did you use?",
+      "candidate_answer": "I had a bug once where the application wasn't working. I looked at the code and found the problem. I fixed it by changing some lines.",
+      "quality_level": "poor",
+      "human_verified_scores": {
+        "technical_aptitude_score": 1,
+        "problem_solving_score": 1,
+        "communication_score": 1
+      },
+      "evaluator_notes": "Vague response with no specific debugging methodology or tools mentioned"
+    },
+    {
+      "id": 5,
+      "role": "technical",
+      "question_id": 3,
+      "question": "How would you optimize a slow-performing API endpoint that handles user authentication?",
+      "candidate_answer": "I'd start by profiling the endpoint to identify bottlenecks. Common optimizations include implementing Redis caching for session data, optimizing database queries with proper indexing, using connection pooling, and implementing rate limiting. I'd also consider using JWT tokens to reduce database calls for session validation.",
+      "quality_level": "good",
+      "human_verified_scores": {
+        "technical_aptitude_score": 4,
+        "critical_thinking_score": 4,
+        "problem_solving_score": 4
+      },
+      "evaluator_notes": "Good understanding of optimization techniques with practical solutions"
+    },
+    {
+      "id": 6,
+      "role": "technical",
+      "question_id": 4,
+      "question": "Tell me about a time when you had to learn a new technology quickly for a project. How did you approach it?",
+      "candidate_answer": "I needed to learn React Native for a mobile project with a 6-week deadline. I started with official documentation, built small practice apps, joined relevant Discord communities for quick help, and set up daily learning goals. I also paired with a colleague who had React Native experience for the first week.",
+      "quality_level": "good",
+      "human_verified_scores": {
+        "adaptability_score": 4,
+        "problem_solving_score": 4,
+        "communication_score": 4
+      },
+      "evaluator_notes": "Structured learning approach with good use of available resources"
+    },
+    {
+      "id": 7,
+      "role": "technical",
+      "question_id": 5,
+      "question": "Explain how you would design a system to handle 1 million concurrent users. What are the key considerations?",
+      "candidate_answer": "Key considerations include horizontal scaling with load balancers, microservices architecture for component isolation, CDN for static content, database sharding and read replicas, caching layers with Redis, message queues for async processing, and monitoring systems. I'd also implement circuit breakers and graceful degradation for reliability.",
+      "quality_level": "excellent",
+      "human_verified_scores": {
+        "technical_aptitude_score": 5,
+        "critical_thinking_score": 5,
+        "problem_solving_score": 5
+      },
+      "evaluator_notes": "Comprehensive system design understanding with multiple scaling strategies"
+    },
+    {
+      "id": 8,
+      "role": "technical",
+      "question_id": 3,
+      "question": "How would you optimize a slow-performing API endpoint that handles user authentication?",
+      "candidate_answer": "Make it faster by using better code and maybe caching.",
+      "quality_level": "poor",
+      "human_verified_scores": {
+        "technical_aptitude_score": 1,
+        "critical_thinking_score": 1,
+        "problem_solving_score": 1
+      },
+      "evaluator_notes": "Extremely vague with no specific optimization strategies or understanding"
+    },
+    {
+      "id": 9,
+      "role": "technical",
+      "question_id": 4,
+      "question": "Tell me about a time when you had to learn a new technology quickly for a project. How did you approach it?",
+      "candidate_answer": "I had to learn Vue.js in 2 weeks. I read the documentation and watched some YouTube tutorials. Then I started coding and asked questions when I got stuck.",
+      "quality_level": "average",
+      "human_verified_scores": {
+        "adaptability_score": 3,
+        "problem_solving_score": 3,
+        "communication_score": 3
+      },
+      "evaluator_notes": "Basic learning approach but lacks structured methodology and deeper strategy"
+    },
+    {
+      "id": 10,
+      "role": "technical",
+      "question_id": 5,
+      "question": "Explain how you would design a system to handle 1 million concurrent users. What are the key considerations?",
+      "candidate_answer": "I would use multiple servers and databases to handle the load. Load balancing would distribute users across servers. Caching would help with performance.",
+      "quality_level": "average",
+      "human_verified_scores": {
+        "technical_aptitude_score": 3,
+        "critical_thinking_score": 3,
+        "problem_solving_score": 3
+      },
+      "evaluator_notes": "Basic understanding of scaling concepts but lacks depth and specific implementation details"
+    },
+    {
+      "id": 11,
+      "role": "operations_manager",
+      "question_id": 1,
+      "question": "Describe how you would handle a situation where multiple urgent projects have competing deadlines. Walk me through your process.",
+      "candidate_answer": "I'd first assess each project's business impact and stakeholder importance using a priority matrix. Then I'd meet with project leads to understand resource requirements and potential for timeline adjustments. I'd communicate transparently with stakeholders about constraints and negotiate realistic timelines. Finally, I'd implement daily standups to track progress and adjust resources dynamically.",
+      "quality_level": "excellent",
+      "human_verified_scores": {
+        "time_management_score": 5,
+        "leadership_score": 5,
+        "communication_score": 5
+      },
+      "evaluator_notes": "Systematic approach with stakeholder management and clear communication strategy"
+    },
+    {
+      "id": 12,
+      "role": "operations_manager",
+      "question_id": 2,
+      "question": "Tell me about a time when you had to deal with an angry customer or stakeholder. How did you resolve the situation?",
+      "candidate_answer": "A client was upset about delayed deliverables affecting their launch. I listened actively to understand their concerns, acknowledged the impact on their business, and took ownership of the delay. I immediately assembled a task force to accelerate delivery and provided daily updates until resolution. The client appreciated our transparency and we maintained the relationship.",
+      "quality_level": "excellent",
+      "human_verified_scores": {
+        "customer_service_score": 5,
+        "communication_score": 5,
+        "leadership_score": 4
+      },
+      "evaluator_notes": "Strong customer service skills with proactive resolution and relationship preservation"
+    },
+    {
+      "id": 13,
+      "role": "operations_manager",
+      "question_id": 1,
+      "question": "Describe how you would handle a situation where multiple urgent projects have competing deadlines. Walk me through your process.",
+      "candidate_answer": "I would look at which projects are most important and try to do those first. If there's not enough time, I'd ask for help or see if deadlines can be moved.",
+      "quality_level": "poor",
+      "human_verified_scores": {
+        "time_management_score": 2,
+        "leadership_score": 2,
+        "communication_score": 2
+      },
+      "evaluator_notes": "Oversimplified approach lacking systematic prioritization methodology"
+    },
+    {
+      "id": 14,
+      "role": "operations_manager",
+      "question_id": 3,
+      "question": "How would you motivate a team that's been working on a challenging project for several months and morale is low?",
+      "candidate_answer": "I'd start by conducting one-on-ones to understand individual concerns and frustrations. Then organize team activities to rebuild camaraderie, break down the remaining work into smaller achievable milestones, and celebrate incremental wins. I'd also ensure the team understands the project's impact and value to maintain purpose-driven motivation.",
+      "quality_level": "excellent",
+      "human_verified_scores": {
+        "leadership_score": 5,
+        "teamwork_score": 5,
+        "communication_score": 4
+      },
+      "evaluator_notes": "Comprehensive motivation strategy addressing both individual and team needs"
+    },
+    {
+      "id": 15,
+      "role": "operations_manager",
+      "question_id": 4,
+      "question": "Describe your approach to coordinating a cross-functional project involving multiple departments with different priorities.",
+      "candidate_answer": "I'd establish a governance structure with representatives from each department, create a shared project charter outlining goals and success metrics, implement regular cross-functional meetings, and use project management tools for transparency. I'd also identify and address conflicts early through stakeholder mapping and influence analysis.",
+      "quality_level": "good",
+      "human_verified_scores": {
+        "teamwork_score": 4,
+        "time_management_score": 4,
+        "leadership_score": 4
+      },
+      "evaluator_notes": "Solid project coordination approach with good understanding of cross-functional challenges"
+    },
+    {
+      "id": 16,
+      "role": "operations_manager",
+      "question_id": 2,
+      "question": "Tell me about a time when you had to deal with an angry customer or stakeholder. How did you resolve the situation?",
+      "candidate_answer": "I had an angry customer once. I tried to calm them down and solve their problem. Eventually they were less angry.",
+      "quality_level": "poor",
+      "human_verified_scores": {
+        "customer_service_score": 1,
+        "communication_score": 1,
+        "leadership_score": 1
+      },
+      "evaluator_notes": "Vague response with no specific customer service techniques or resolution strategy"
+    },
+    {
+      "id": 17,
+      "role": "operations_manager",
+      "question_id": 5,
+      "question": "How do you ensure quality standards are maintained while also meeting tight operational deadlines?",
+      "candidate_answer": "I implement quality checkpoints at critical project phases, use automation for routine quality checks, and maintain a risk register to identify potential quality issues early. I also ensure team training on quality standards and create standard operating procedures. When deadlines are tight, I prioritize core quality metrics over nice-to-have features.",
+      "quality_level": "excellent",
+      "human_verified_scores": {
+        "time_management_score": 5,
+        "leadership_score": 4,
+        "communication_score": 4
+      },
+      "evaluator_notes": "Balanced approach to quality and speed with systematic quality management"
+    },
+    {
+      "id": 18,
+      "role": "operations_manager",
+      "question_id": 3,
+      "question": "How would you motivate a team that's been working on a challenging project for several months and morale is low?",
+      "candidate_answer": "I would talk to the team and try to make them feel better. Maybe organize some team building activities or give them a pep talk.",
+      "quality_level": "average",
+      "human_verified_scores": {
+        "leadership_score": 3,
+        "teamwork_score": 3,
+        "communication_score": 3
+      },
+      "evaluator_notes": "Basic motivation concepts but lacks depth and systematic approach"
+    },
+    {
+      "id": 19,
+      "role": "operations_manager",
+      "question_id": 4,
+      "question": "Describe your approach to coordinating a cross-functional project involving multiple departments with different priorities.",
+      "candidate_answer": "I'd try to get everyone to work together and make sure they communicate. I'd have regular meetings to keep track of progress and make sure everyone knows what they need to do.",
+      "quality_level": "average",
+      "human_verified_scores": {
+        "teamwork_score": 3,
+        "time_management_score": 3,
+        "leadership_score": 3
+      },
+      "evaluator_notes": "Basic coordination understanding but lacks specific methodologies for complex cross-functional work"
+    },
+    {
+      "id": 20,
+      "role": "operations_manager",
+      "question_id": 5,
+      "question": "How do you ensure quality standards are maintained while also meeting tight operational deadlines?",
+      "candidate_answer": "I make sure the team knows quality is important and we check things before they go out. If deadlines are tight, we work longer hours to maintain quality.",
+      "quality_level": "poor",
+      "human_verified_scores": {
+        "time_management_score": 2,
+        "leadership_score": 2,
+        "communication_score": 2
+      },
+      "evaluator_notes": "Simplistic approach relying on overtime rather than systematic quality management"
+    }
+  ],
+  "validation_script_structure": {
+    "script_name": "golden_set_validator.py",
+    "purpose": "Compare LLM evaluator scores against human-verified golden dataset",
+    "key_functions": [
+      "load_golden_dataset()",
+      "run_llm_evaluator(question, answer, rubric)",
+      "calculate_score_differences(llm_scores, human_scores)", 
+      "generate_comparison_report()",
+      "calculate_inter_rater_reliability()",
+      "export_results_to_csv()"
+    ],
+    "metrics_to_compare": [
+      "mean_absolute_error",
+      "correlation_coefficient", 
+      "agreement_within_1_point",
+      "score_distribution_analysis",
+      "bias_detection_results"
+    ],
+    "output_format": "CSV with columns: id, question_id, llm_score, human_score, difference, agreement"
+  }
+}

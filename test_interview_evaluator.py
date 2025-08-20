@@ -128,12 +128,42 @@ class TestInterviewEvaluator:
         # Create a more detailed test case with realistic data
         sample_question = "Describe a challenging project you worked on and how you approached it."
         sample_answer = "I led a team that rebuilt our authentication system. We faced tight deadlines and technical debt, but I organized the work into manageable sprints, implemented automated testing, and delivered on time."
+        # Example Golden Dataset for Interview Evaluation
+        golden_dataset = [
+            {
+                "question": "Explain the difference between Python lists and tuples",
+                "candidate_answer": "Lists are mutable and use square brackets, tuples are immutable and use parentheses. Lists can be modified after creation, tuples cannot.",
+                "expert_evaluation": {
+                    "technical_score": 4,
+                    "communication_score": 4,
+                    "reasoning": "Accurate technical explanation with clear examples. Minor detail missing about performance implications."
+                }
+            },
+            {
+                "question": "Describe your experience with databases",
+                "candidate_answer": "I've worked with SQL and NoSQL databases extensively, optimizing queries and designing schemas for high-traffic applications.",
+                "expert_evaluation": {
+                    "technical_score": 4,
+                    "communication_score": 4,
+                    "reasoning": "Shows good technical breadth, could benefit from specific examples or metrics."
+                }
+            },
+            {
+                "question": "What is your biggest weakness?",
+                "candidate_answer": "I sometimes focus too much on perfecting code instead of meeting deadlines.",
+                "expert_evaluation": {
+                    "technical_score": 3,
+                    "communication_score": 4,
+                    "reasoning": "Honest self-reflection with professional context. Shows self-awareness."
+                }
+            }
+        ]
         
         # Create the actual result from our evaluator function
         evaluation_result = evaluate_candidate_response(
-            sample_question, 
-            sample_answer, 
-            {"communication": "1-5 scale", "technical": "1-5 scale"}
+            sample_question, #question for question in golden_dataset.question
+            sample_answer, #candidate_answer for question in golden_dataset.candidate_answer
+            {"communication": "1-5 scale", "technical": "1-5 scale"} #evaluation_params for question in golden_dataset.expert_evaluation
         )
         
         # Create a properly formatted test case
