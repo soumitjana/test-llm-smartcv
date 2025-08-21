@@ -1,0 +1,107 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.0.6 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36" version="28.0.6">
+  <diagram name="Page-1" id="flowchart-id">
+    <mxGraphModel dx="1955" dy="516" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="step1" value="1. Candidate Response" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F9FAFB;strokeColor=#E5E7EB;fontSize=12;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="300" y="40" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="step2" value="2. AI Evaluator&#xa;(grades using rubric)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F9FAFB;strokeColor=#E5E7EB;fontSize=12;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="300" y="140" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="step3" value="3. Evaluation Result + Explanation&#xa;(stored)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F9FAFB;strokeColor=#E5E7EB;fontSize=12;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="300" y="240" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="step4a" value="4a. Validation Layer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF2FF;strokeColor=#C7D2FE;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="50" y="340" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="step5a" value="5a. Metrics Generated&lt;div&gt;&lt;ul&gt;&lt;li&gt;Bias detection&lt;/li&gt;&lt;li&gt;Consistency&lt;/li&gt;&lt;li&gt;Score Distribution&lt;/li&gt;&lt;li&gt;Golden Dataset validation&lt;/li&gt;&lt;li&gt;Calibration&lt;/li&gt;&lt;li&gt;Inter-rater reliability&lt;/li&gt;&lt;li&gt;Reasoning Quality&lt;/li&gt;&lt;li&gt;Rubric adherence&lt;/li&gt;&lt;li&gt;Correctness&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#F59E0B;fontSize=10;" parent="1" vertex="1">
+          <mxGeometry x="50" y="420" width="200" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="OYXAVMEfWTBfARbJcclk-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="step6a">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="430" y="890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="step6a" value="6a. Evaluation Report&#xa;• AI Score &amp; Reasoning&#xa;• Validation Metrics&#xa;• Quality Assurance" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#F59E0B;fontSize=10;" parent="1" vertex="1">
+          <mxGeometry x="50" y="660" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="step4b" value="4b. Organization Member Review" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF2FF;strokeColor=#C7D2FE;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="550" y="340" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="review1" value="Review Process&#xa;• Accept/Adjust/Reject&#xa;• Provide Feedback&#xa;• Quality Assessment" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FECACA;strokeColor=#DC2626;fontSize=10;" parent="1" vertex="1">
+          <mxGeometry x="550" y="480" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="step5b" value="5b. Feedback Collection&#xa;• Member Adjustments&#xa;• Quality Ratings&#xa;• Comments &amp; Notes" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FECACA;strokeColor=#DC2626;fontSize=10;" parent="1" vertex="1">
+          <mxGeometry x="550" y="660" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="step7" value="7. Feedback Loop &amp; Continuous Improvement&#xa;• Creates ground-truth dataset&#xa;• AI Evaluator retrains/retunes&#xa;• System Performance Monitoring" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F9FAFB;strokeColor=#E5E7EB;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="310" y="890" width="250" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow1-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9CA3AF;strokeWidth=2;endArrow=classic;" parent="1" source="step1" target="step2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow2-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9CA3AF;strokeWidth=2;endArrow=classic;" parent="1" source="step2" target="step3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow3-4a" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#F59E0B;strokeWidth=2;endArrow=classic;" parent="1" source="step3" target="step4a" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow4a-5a" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#F59E0B;strokeWidth=2;endArrow=classic;" parent="1" source="step4a" target="step5a" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow5a-6a" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#F59E0B;strokeWidth=2;endArrow=classic;" parent="1" source="step5a" target="step6a" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow3-4b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DC2626;strokeWidth=2;endArrow=classic;" parent="1" source="step3" target="step4b" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow4b-review" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DC2626;strokeWidth=2;endArrow=classic;" parent="1" source="step4b" target="review1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow-review-5b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DC2626;strokeWidth=2;endArrow=classic;" parent="1" source="review1" target="step5b" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow5b-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DC2626;strokeWidth=2;endArrow=classic;" parent="1" source="step5b" target="step7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="feedback-loop" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#10B981;strokeWidth=2;endArrow=classic;dashed=1;exitX=1.005;exitY=0.606;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="step5b" target="step2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="708" />
+              <mxPoint x="860" y="190" />
+            </Array>
+            <mxPoint x="1100" y="690" as="sourcePoint" />
+            <mxPoint x="880" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="labelPathA" value="Path A:&#xa;Validation &amp; Metrics" style="text;html=1;strokeColor=#F59E0B;fillColor=#FEF3C7;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=10;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="310" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="labelPathB" value="Path B:&#xa;Human Review" style="text;html=1;strokeColor=#DC2626;fillColor=#FECACA;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=10;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="600" y="310" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="feedbackLabel" value="Feedback&#xa;Loop" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;fontStyle=1;fontColor=#10B981;rotation=90;" parent="1" vertex="1">
+          <mxGeometry x="840" y="360" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="AI Interview Evaluator - Dual Path Validation Pipeline" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="200" y="10" width="400" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OYXAVMEfWTBfARbJcclk-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#10B981;strokeWidth=2;endArrow=classic;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.333;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="step2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-11" y="700" />
+              <mxPoint x="-11" y="160" />
+            </Array>
+            <mxPoint x="49.37" y="700" as="sourcePoint" />
+            <mxPoint x="290" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OYXAVMEfWTBfARbJcclk-4" value="Feedback&#xa;Loop" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;fontStyle=1;fontColor=#10B981;rotation=-90;" vertex="1" parent="1">
+          <mxGeometry x="-65" y="395" width="60" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

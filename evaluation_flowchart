@@ -1,0 +1,39 @@
+digraph {
+	pad=0.2 rankdir=TB splines=ortho
+	node [color="#E5E7EB" fillcolor="#F9FAFB" fontname=Helvetica fontsize=11 penwidth=1.2 shape=box style="rounded,filled"]
+	edge [arrowsize=0.8 color="#9CA3AF" penwidth=1.4]
+	1 [label="1. Candidate Response"]
+	2 [label="2. AI Evaluator"]
+	3 [label="3. Evaluation Result + Explanation"]
+	node [color="#C7D2FE" fillcolor="#EEF2FF" fontname="Helvetica-Bold" fontsize=11 penwidth=1.4 shape=box style="rounded,filled"]
+	4 [label="4. Validation Layer (Automated)"]
+	node [color="#E5E7EB" fillcolor="#F9FAFB" fontname=Helvetica fontsize=11 penwidth=1.2 shape=box style="rounded,filled"]
+	"4a" [label="a. Secondary LLM Judge Cross-Check"]
+	"4b" [label="b. Consistency Verification"]
+	"4c" [label="c. Bias Detection Scan"]
+	"4d" [label="d. Historical Drift Analysis"]
+	5 [label="5. Evaluation Report Generation
+- AI Score & Justification
+- Validation Confidence Metrics
+- Quality Assurance Flags"]
+	6 [label="6. Human Review Interface
+- Accept/Adjust/Reject Options
+- Feedback Capture System"]
+	7 [label="7. Continuous Improvement Loop
+- Ground Truth Dataset Updates
+- Model Retraining/Retuning
+- System Performance Monitoring"]
+	1 -> 2
+	2 -> 3
+	3 -> 4
+	4 -> 5
+	5 -> 6
+	6 -> 7
+	{
+		rank=same
+		4 -> "4a"
+		4 -> "4b"
+		4 -> "4c"
+		4 -> "4d"
+	}
+}

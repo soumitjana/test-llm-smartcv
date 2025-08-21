@@ -113,7 +113,11 @@ class TestInterviewEvaluator:
 
 # Optional: G-Eval for when you have reference data
     def test_correctness_with_reference(self):
-        '''Use when you have small golden dataset'''
+        """GEval-based correctness: compare evaluator output to human-annotated golden dataset.
+
+        Uses GEval (DeepEval) to measure agreement with expert labels. Run when you
+        have a curated golden_dataset and want an automated correctness metric.
+        """
         
         # Properly configure GEval with enum values for evaluation_params
         correctness_metric = GEval(

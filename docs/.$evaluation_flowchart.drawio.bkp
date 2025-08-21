@@ -1,0 +1,138 @@
+<mxfile host="app.diagrams.net" modified="2025-01-21T10:00:00.000Z" agent="5.0" etag="xyz" version="24.7.17">
+  <diagram name="Page-1" id="flowchart-id">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        
+        <!-- Main Flow Boxes -->
+        <mxCell id="step1" value="1. Candidate Response" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F9FAFB;strokeColor=#E5E7EB;fontSize=12;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="300" y="40" width="200" height="60" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="step2" value="2. AI Evaluator&#xa;(grades using rubric)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F9FAFB;strokeColor=#E5E7EB;fontSize=12;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="300" y="140" width="200" height="60" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="step3" value="3. Evaluation Result + Explanation&#xa;(stored)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F9FAFB;strokeColor=#E5E7EB;fontSize=12;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="300" y="240" width="200" height="60" as="geometry"/>
+        </mxCell>
+        
+        <!-- Path A - Validation Layer -->
+        <mxCell id="step4a" value="4a. Validation Layer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF2FF;strokeColor=#C7D2FE;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="340" width="200" height="50" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="validation1" value="Secondary LLM&#xa;Judge Cross-Check" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#F59E0B;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="20" y="420" width="100" height="50" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="validation2" value="Consistency&#xa;Verification" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#F59E0B;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="130" y="420" width="100" height="50" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="validation3" value="Bias Detection&#xa;Scan" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#F59E0B;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="20" y="480" width="100" height="50" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="validation4" value="Historical Drift&#xa;Analysis" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#F59E0B;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="130" y="480" width="100" height="50" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="step5a" value="5a. Metrics Generated&#xa;• Confidence Scores&#xa;• Quality Flags&#xa;• System Health" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#F59E0B;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="50" y="560" width="200" height="80" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="step6a" value="6a. Evaluation Report&#xa;• AI Score &amp; Reasoning&#xa;• Validation Metrics&#xa;• Quality Assurance" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#F59E0B;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="50" y="660" width="200" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- Path B - Review -->
+        <mxCell id="step4b" value="4b. Organization Member Review" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF2FF;strokeColor=#C7D2FE;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="550" y="340" width="200" height="50" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="review1" value="Review Process&#xa;• Accept/Adjust/Reject&#xa;• Provide Feedback&#xa;• Quality Assessment" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FECACA;strokeColor=#DC2626;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="550" y="420" width="200" height="80" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="step5b" value="5b. Feedback Collection&#xa;• Member Adjustments&#xa;• Quality Ratings&#xa;• Comments &amp; Notes" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FECACA;strokeColor=#DC2626;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="550" y="520" width="200" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- Continuous Improvement -->
+        <mxCell id="step7" value="7. Feedback Loop &amp; Continuous Improvement&#xa;• Creates ground-truth dataset&#xa;• AI Evaluator retrains/retunes&#xa;• System Performance Monitoring" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F9FAFB;strokeColor=#E5E7EB;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="300" y="620" width="250" height="100" as="geometry"/>
+        </mxCell>
+        
+        <!-- Main Flow Arrows -->
+        <mxCell id="arrow1-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9CA3AF;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="step1" target="step2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="arrow2-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9CA3AF;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="step2" target="step3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <!-- Path A Arrows -->
+        <mxCell id="arrow3-4a" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#F59E0B;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="step3" target="step4a">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="arrow4a-5a" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#F59E0B;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="step4a" target="step5a">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="arrow5a-6a" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#F59E0B;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="step5a" target="step6a">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <!-- Path B Arrows -->
+        <mxCell id="arrow3-4b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DC2626;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="step3" target="step4b">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="arrow4b-review" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DC2626;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="step4b" target="review1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="arrow-review-5b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DC2626;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="review1" target="step5b">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="arrow5b-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DC2626;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="step5b" target="step7">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <!-- Feedback Loop Arrow -->
+        <mxCell id="feedback-loop" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#10B981;strokeWidth=2;endArrow=classic;dashed=1;" edge="1" parent="1" source="step7" target="step2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="670"/>
+              <mxPoint x="280" y="170"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Labels -->
+        <mxCell id="labelPathA" value="Path A:&#xa;Validation &amp; Metrics" style="text;html=1;strokeColor=#F59E0B;fillColor=#FEF3C7;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="310" width="100" height="30" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="labelPathB" value="Path B:&#xa;Human Review" style="text;html=1;strokeColor=#DC2626;fillColor=#FECACA;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="310" width="100" height="30" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="feedbackLabel" value="Feedback&#xa;Loop" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;fontStyle=1;fontColor=#10B981;rotation=90;" vertex="1" parent="1">
+          <mxGeometry x="250" y="400" width="60" height="30" as="geometry"/>
+        </mxCell>
+        
+        <!-- Title -->
+        <mxCell id="title" value="AI Interview Evaluator - Dual Path Validation Pipeline" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="10" width="400" height="30" as="geometry"/>
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
